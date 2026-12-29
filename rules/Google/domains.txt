@@ -644,6 +644,7 @@ domain:solveforx.com
 domain:stadia.dev
 domain:stcroixmosquito.com
 domain:stcroixmosquitoproject.com
+domain:stitch.google.com
 domain:stitch.withgoogle.com
 domain:studywatchbyverily.com
 domain:studywatchbyverily.org
@@ -686,7 +687,6 @@ domain:webrtc.org
 domain:weltweitwachsen.de
 domain:whatbrowser.org
 domain:whats.new
-domain:wide-youtube.l.google.com
 domain:widevine.com
 domain:withgoogle.com
 domain:withyoutube.com
@@ -712,7 +712,6 @@ domain:youtu.be
 domain:youtube
 domain:youtube-3rd-party.com
 domain:youtube-nocookie.com
-domain:youtube-ui.l.google.com
 domain:youtube.ae
 domain:youtube.al
 domain:youtube.am
@@ -736,11 +735,16 @@ domain:youtube.co.hu
 domain:youtube.co.id
 domain:youtube.co.il
 domain:youtube.co.in
+domain:youtube.co.it
 domain:youtube.co.jp
 domain:youtube.co.ke
 domain:youtube.co.kr
 domain:youtube.co.ma
+domain:youtube.co.me
+domain:youtube.co.ni
+domain:youtube.co.nl
 domain:youtube.co.nz
+domain:youtube.co.rs
 domain:youtube.co.th
 domain:youtube.co.tz
 domain:youtube.co.ug
@@ -758,6 +762,7 @@ domain:youtube.com.bo
 domain:youtube.com.br
 domain:youtube.com.by
 domain:youtube.com.co
+domain:youtube.com.cy
 domain:youtube.com.do
 domain:youtube.com.ec
 domain:youtube.com.ee
@@ -771,6 +776,7 @@ domain:youtube.com.hn
 domain:youtube.com.hr
 domain:youtube.com.jm
 domain:youtube.com.jo
+domain:youtube.com.kh
 domain:youtube.com.kw
 domain:youtube.com.lb
 domain:youtube.com.lv
@@ -803,17 +809,19 @@ domain:youtube.cr
 domain:youtube.cz
 domain:youtube.de
 domain:youtube.dk
+domain:youtube.ec
 domain:youtube.ee
 domain:youtube.es
 domain:youtube.fi
 domain:youtube.fr
 domain:youtube.ge
-domain:youtube.googleapis.com
 domain:youtube.gr
 domain:youtube.gt
 domain:youtube.hk
+domain:youtube.hn
 domain:youtube.hr
 domain:youtube.hu
+domain:youtube.id
 domain:youtube.ie
 domain:youtube.in
 domain:youtube.iq
@@ -824,6 +832,7 @@ domain:youtube.jp
 domain:youtube.kr
 domain:youtube.kz
 domain:youtube.la
+domain:youtube.li
 domain:youtube.lk
 domain:youtube.lt
 domain:youtube.lu
@@ -865,8 +874,8 @@ domain:youtube.ua
 domain:youtube.ug
 domain:youtube.uy
 domain:youtube.vn
+domain:youtubebrandcast.com
 domain:youtubeeducation.com
-domain:youtubeembeddedplayer.googleapis.com
 domain:youtubefanfest.com
 domain:youtubegaming.com
 domain:youtubego.co.id
@@ -875,9 +884,10 @@ domain:youtubego.com
 domain:youtubego.com.br
 domain:youtubego.id
 domain:youtubego.in
-domain:youtubei.googleapis.com
 domain:youtubekids.com
 domain:youtubemobilesupport.com
+domain:youtubemusic.com
+domain:youtubetv.com
 domain:yt.be
 domain:ytimg.com
 domain:zukunftswerkstatt.de
@@ -1001,6 +1011,7 @@ full:gstaticadssl.l.google.com
 full:gtm.oasisfeng.com
 full:i.pki.goog
 full:imasdk.googleapis.com
+full:jnn-pa.googleapis.com
 full:labstailwind.pa.googleapis.com
 full:mtalk-dev.google.com
 full:mtalk-staging.google.com
@@ -1120,6 +1131,7 @@ full:ssl.gstatic.com
 full:staging-controlbe.floonet.goog
 full:staging-databe.floonet.goog
 full:staging.databe.floonet.goog
+full:stitch.googleapis.com
 full:tac.googleapis.com
 full:tools.google.com
 full:update.crashlytics.com
@@ -1127,6 +1139,7 @@ full:update.googleapis.com
 full:wear.googleapis.com
 full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
+full:wide-youtube.l.google.com
 full:www-google-analytics.l.google.com
 full:www-googletagmanager.l.google.com
 full:www.destinationurl.com
@@ -1134,6 +1147,10 @@ full:www.gstatic.com
 full:www.pxcc.com
 full:www.recaptcha-cn.net
 full:www.recaptcha.net
+full:youtube-ui.l.google.com
+full:youtube.googleapis.com
+full:youtubeembeddedplayer.googleapis.com
+full:youtubei.googleapis.com
 full:yt3.googleusercontent.com
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
 regexp:^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
