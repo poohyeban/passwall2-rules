@@ -265,6 +265,7 @@ domain:google-analytics.com
 domain:google-syndication.com
 domain:google.ad
 domain:google.ae
+domain:google.ai
 domain:google.al
 domain:google.am
 domain:google.as
